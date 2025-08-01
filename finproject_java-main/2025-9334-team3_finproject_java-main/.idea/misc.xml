@@ -1,0 +1,8 @@
+<project version="4">
+  <component name="GitLabDefaultAccount">
+    <option name="defaultAccountId" value="0d10b54b-146d-409c-ba2a-4cd19141a134" />
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_1_8" project-jdk-name="zulu-1.8" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
